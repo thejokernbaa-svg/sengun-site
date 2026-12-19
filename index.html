@@ -1,65 +1,52 @@
 <!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101010">
-  <meta name="description" content="SENGÜN — statistiques, performances et actualités d'Alperen Şengün, pivot des Houston Rockets.">
-  <title>SENGÜN — Alperen Şengün</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>SENGÜN — Alperen Şengün</title>
+<meta name="description" content="Le hub des fans d'Alperen Şengün.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="#home">SENGÜN<span>.</span></a>
-  <nav><a href="#stats">STATISTIQUES</a><a href="#games">MATCHS</a><a href="#career">PARCOURS</a></nav>
-  <a class="nba-link" href="https://www.nba.com/player/1630578/alperen-sengun/profile" target="_blank" rel="noreferrer">PROFIL NBA ↗</a>
+<a class="brand" href="#home">SENG<span>Ü</span>N<span class="dot">.</span></a>
+<nav><a href="#profile" data-fr="PROFIL" data-tr="PROFİL">PROFIL</a><a href="#stats" data-fr="STATS" data-tr="İSTATİSTİK">STATS</a><a href="#games" data-fr="MATCHS" data-tr="MAÇLAR">MATCHS</a><a href="#career" data-fr="PARCOURS" data-tr="KARİYER">PARCOURS</a></nav>
+<div class="top-actions"><button id="lang-toggle" class="lang-toggle" type="button" aria-label="Change language">TR</button><a class="nba-link" href="https://www.nba.com/player/1630578/alperen-sengun" target="_blank" rel="noreferrer">NBA.COM ↗</a></div>
 </header>
 <main>
-<section class="hero" id="home">
-  <div class="hero-bg"></div><div class="hero-copy">
-    <p class="eyebrow"><span class="live-dot"></span> HOUSTON ROCKETS · #28 · PIVOT</p>
-    <h1>ALPEREN<br><em>ŞENGÜN</em></h1>
-    <p class="hero-sub">THE TURKISH<br>DELIGHT.</p>
-    <div class="hero-actions"><a class="button primary" href="#stats">VOIR LES STATS <span>↘</span></a><a class="button ghost" href="#games">DERNIERS MATCHS</a></div>
-  </div>
-  <div class="hero-player">
-    <div class="player-orbit orbit-one"></div><div class="player-orbit orbit-two"></div>
-    <div class="jersey"><span>HOUSTON</span><strong>28</strong><small>ROCKETS</small></div>
-    <div class="player-caption">CENTER <b>6'11"</b><span>GİRESUN, TÜRKİYE</span></div>
-  </div>
-  <div class="hero-bottom"><span>HOUSTON, TEXAS</span><span>EST. 2021 — NBA</span><span>SCROLL TO EXPLORE ↓</span></div>
-</section>
-<section class="ticker"><div>ALPEREN ŞENGÜN <b>✳</b> HOUSTON ROCKETS <b>✳</b> THE TURKISH DELIGHT <b>✳</b> ALPEREN ŞENGÜN <b>✳</b> HOUSTON ROCKETS <b>✳</b></div></section>
-<section class="section stats-section" id="stats">
-  <div class="section-head"><div><p class="eyebrow">01 / SEASON AT A GLANCE</p><h2>SAISON <em>2026–27</em></h2></div><div class="source-note" id="updated">Données de référence : NBA.com · 19 déc. 2026</div></div>
-  <div class="stat-grid">
-    <article class="stat-card featured"><span>POINTS / MATCH</span><strong id="pts">22.2</strong><small>PPG</small><i>01</i></article>
-    <article class="stat-card"><span>REBONDS / MATCH</span><strong id="reb">8.8</strong><small>RPG</small><i>02</i></article>
-    <article class="stat-card"><span>PASSES / MATCH</span><strong id="ast">7.4</strong><small>APG</small><i>03</i></article>
-    <article class="stat-card"><span>TAILLE</span><strong>6'11"</strong><small>2,11 M</small><i>04</i></article>
-  </div>
-  <div class="stats-footer"><span>HOUSTON ROCKETS · #28</span><span id="status">CHIFFRES NBA DE RÉFÉRENCE</span><button id="refresh" class="refresh">↻ ACTUALISER</button></div>
-</section>
-<section class="section games-section" id="games">
-  <div class="section-head"><div><p class="eyebrow">02 / ON THE COURT</p><h2>DERNIERS <em>MATCHS</em></h2></div><p class="section-desc">Les cinq dernières performances publiées sur le profil NBA.</p></div>
-  <div class="table-wrap"><table><thead><tr><th>DATE</th><th>ADVERSAIRE</th><th>RÉSULTAT</th><th>MIN</th><th>PTS</th><th>REB</th><th>AST</th><th>FG%</th></tr></thead><tbody id="gameRows"></tbody></table></div>
-  <p class="fineprint">Source : profil officiel NBA. Les statistiques affichées correspondent aux données récupérées lors de la préparation de cette version.</p>
-</section>
-<section class="feature-band">
-  <div><p class="eyebrow">THE COMPLETE BIG MAN</p><h2>PLUS QU’UN<br><em>INTÉRIEUR.</em></h2></div>
-  <p>Vision de jeu, toucher près du cercle et créativité à la passe : Şengün apporte une dimension singulière au jeu des Rockets.</p>
-</section>
-<section class="section career-section" id="career">
-  <div class="section-head"><div><p class="eyebrow">03 / THE JOURNEY</p><h2>SON <em>PARCOURS</em></h2></div></div>
-  <div class="timeline">
-    <article><span>2021</span><div><h3>DRAFT NBA</h3><p>Sélectionné en 16e position lors de la draft NBA 2021. Ses droits sont transférés à Houston le soir de la draft.</p></div></article>
-    <article><span>2021—</span><div><h3>HOUSTON ROCKETS</h3><p>Il rejoint les Rockets et s'impose progressivement comme une pièce centrale du projet de Houston.</p></div></article>
-    <article><span>2025—26</span><div><h3>ALL-STAR</h3><p>Deux sélections All-Star NBA, selon la fiche officielle du joueur.</p></div></article>
-  </div>
-</section>
-<section class="closing"><p>BUILT FOR THE LOVE OF THE GAME</p><h2>ALWAYS<br><em>RISING.</em></h2><a href="https://www.nba.com/player/1630578/alperen-sengun/profile" target="_blank" rel="noreferrer">SUIVRE ALPEREN SUR NBA.COM ↗</a></section>
+<section class="hero" id="home"><div class="hero-copy">
+<p class="eyebrow"><span></span> HOUSTON ROCKETS · #28 · CENTER</p>
+<h1>ALPEREN<br><em>ŞENGÜN</em></h1>
+<p class="intro" data-fr="Le talent. La vision. Le jeu." data-tr="Yetenek. Vizyon. Oyun.">Le talent. La vision. Le jeu.</p>
+<p class="hero-note" data-fr="Un espace dédié au jeu et au parcours du pivot turc des Houston Rockets." data-tr="Houston Rockets'ın Türk pivotunun oyununa ve kariyerine adanmış bir taraftar alanı.">Un espace dédié au jeu et au parcours du pivot turc des Houston Rockets.</p>
+<a class="cta" href="#stats"><span data-fr="EXPLORER LES STATS" data-tr="İSTATİSTİKLERİ KEŞFET">EXPLORER LES STATS</span> <b>↘</b></a>
+</div><div class="hero-art" role="img" aria-label="Basketball graphic"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="jersey">28</div><div class="vertical">HOUSTON · TEXAS</div><div class="hero-tag">THE<br>BIG<br>MAN.</div></div>
+<div class="hero-bottom"><span>THE SENGÜN HUB</span><span>EST. 2026</span><span data-fr="CRÉÉ POUR LES FANS ↓" data-tr="TARAFTARLAR İÇİN ↓">CRÉÉ POUR LES FANS ↓</span></div></section>
+<section class="section profile" id="profile"><div class="section-head"><p class="eyebrow">01 / PLAYER PROFILE</p><h2 data-fr="PLUS QU'UN<br><em>PIVOT.</em>" data-tr="BİR PİVOTTAN<br><em>FAZLASI.</em>">PLUS QU'UN<br><em>PIVOT.</em></h2></div>
+<div class="profile-grid"><p class="lead" data-fr="Un intérieur créatif, une vision de meneur et un toucher remarquable. Alperen Şengün s'est imposé comme l'un des joueurs les plus singuliers de sa génération." data-tr="Yaratıcı bir uzun, oyun kurucu vizyonu ve etkileyici bir dokunuş. Alperen Şengün, kendi jenerasyonunun en özel oyuncularından biri olarak öne çıktı.">Un intérieur créatif, une vision de meneur et un toucher remarquable. Alperen Şengün s'est imposé comme l'un des joueurs les plus singuliers de sa génération.</p>
+<div class="facts">
+<div><small data-fr="NATIONALITÉ" data-tr="MİLLİYET">NATIONALITÉ</small><strong data-fr="Turquie 🇹🇷" data-tr="Türkiye 🇹🇷">Turquie 🇹🇷</strong></div>
+<div><small data-fr="ÉQUIPE" data-tr="TAKIM">ÉQUIPE</small><strong>Houston Rockets</strong></div>
+<div><small data-fr="POSTE" data-tr="POZİSYON">POSTE</small><strong data-fr="Pivot" data-tr="Pivot">Pivot</strong></div>
+<div><small data-fr="NUMÉRO" data-tr="FORMA NUMARASI">NUMÉRO</small><strong>#28</strong></div>
+<div><small data-fr="NÉ LE" data-tr="DOĞUM TARİHİ">NÉ LE</small><strong data-fr="25 juillet 2002" data-tr="25 Temmuz 2002">25 juillet 2002</strong></div>
+<div><small data-fr="TAILLE" data-tr="BOY">TAILLE</small><strong>2,11 m</strong></div>
+</div></div></section>
+<section class="section stats-section" id="stats"><div class="section-head"><p class="eyebrow">02 / SEASON OVERVIEW</p><h2 data-fr="LES CHIFFRES<br><em>DU JEU.</em>" data-tr="OYUNUN<br><em>RAKAMLARI.</em>">LES CHIFFRES<br><em>DU JEU.</em></h2></div>
+<p class="muted" data-fr="Les chiffres officiels évoluent au fil de la saison. Consulte la fiche NBA pour les données actualisées." data-tr="Resmî istatistikler sezon boyunca güncellenir. En güncel veriler için NBA oyuncu sayfasını ziyaret et.">Les chiffres officiels évoluent au fil de la saison. Consulte la fiche NBA pour les données actualisées.</p>
+<div class="stat-grid">
+<a class="stat-card" href="https://www.nba.com/stats/player/1630578" target="_blank" rel="noreferrer"><small data-fr="POINTS / MATCH" data-tr="MAÇ BAŞINA SAYI">POINTS / MATCH</small><strong>—</strong><span data-fr="Voir les stats officielles ↗" data-tr="Resmî istatistikleri gör ↗">Voir les stats officielles ↗</span></a>
+<a class="stat-card" href="https://www.nba.com/stats/player/1630578" target="_blank" rel="noreferrer"><small data-fr="REBONDS / MATCH" data-tr="MAÇ BAŞINA RİBAUND">REBONDS / MATCH</small><strong>—</strong><span data-fr="Voir les stats officielles ↗" data-tr="Resmî istatistikleri gör ↗">Voir les stats officielles ↗</span></a>
+<a class="stat-card" href="https://www.nba.com/stats/player/1630578" target="_blank" rel="noreferrer"><small data-fr="PASSES / MATCH" data-tr="MAÇ BAŞINA ASİST">PASSES / MATCH</small><strong>—</strong><span data-fr="Voir les stats officielles ↗" data-tr="Resmî istatistikleri gör ↗">Voir les stats officielles ↗</span></a>
+<a class="stat-card" href="https://www.nba.com/stats/player/1630578" target="_blank" rel="noreferrer"><small data-fr="SAISON" data-tr="SEZON">SAISON</small><strong>26/27</strong><span data-fr="Fiche NBA ↗" data-tr="NBA oyuncu sayfası ↗">Fiche NBA ↗</span></a>
+</div><p class="data-note" data-fr="Les tirets indiquent que les moyennes en direct ne sont pas encore connectées. Aucun chiffre n'est inventé." data-tr="Çizgiler, canlı ortalamaların henüz bağlanmadığını gösterir. Hiçbir istatistik uydurulmamıştır.">Les tirets indiquent que les moyennes en direct ne sont pas encore connectées. Aucun chiffre n'est inventé.</p></section>
+<section class="section games" id="games"><div class="section-head"><p class="eyebrow">03 / GAME CENTER</p><h2 data-fr="CHAQUE MATCH<br><em>COMPTE.</em>" data-tr="HER MAÇ<br><em>ÖNEMLİ.</em>">CHAQUE MATCH<br><em>COMPTE.</em></h2></div>
+<div class="game-panel"><div class="game-icon">🏀</div><div><h3 data-fr="Résultats & calendrier" data-tr="Sonuçlar ve fikstür">Résultats & calendrier</h3><p data-fr="Retrouve les rencontres, box scores et performances d'Alperen sur le centre de matchs officiel de la NBA." data-tr="Alperen'in maçlarını, maç istatistiklerini ve performanslarını NBA'in resmî maç merkezinde takip et.">Retrouve les rencontres, box scores et performances d'Alperen sur le centre de matchs officiel de la NBA.</p></div><a href="https://www.nba.com/player/1630578/alperen-sengun" target="_blank" rel="noreferrer" data-fr="OUVRIR ↗" data-tr="AÇ ↗">OUVRIR ↗</a></div></section>
+<section class="section career" id="career"><div class="section-head"><p class="eyebrow">04 / THE JOURNEY</p><h2 data-fr="UN PARCOURS<br><em>À PART.</em>" data-tr="FARKLI BİR<br><em>YOLCULUK.</em>">UN PARCOURS<br><em>À PART.</em></h2></div>
+<div class="timeline"><div><b>2002</b><span data-fr="Naissance à Giresun, en Turquie." data-tr="Türkiye'nin Giresun şehrinde doğdu.">Naissance à Giresun, en Turquie.</span></div><div><b>2021</b><span data-fr="Draft NBA : sélectionné en 16e position." data-tr="NBA Draftı'nda 16. sıradan seçildi.">Draft NBA : sélectionné en 16e position.</span></div><div><b>2021</b><span data-fr="Débuts en NBA avec les Houston Rockets." data-tr="Houston Rockets formasıyla NBA kariyerine başladı.">Débuts en NBA avec les Houston Rockets.</span></div><div><b>2024</b><span data-fr="Première sélection au NBA All-Star Game." data-tr="İlk kez NBA All-Star seçildi.">Première sélection au NBA All-Star Game.</span></div></div></section>
 </main>
-<footer><a class="brand" href="#home">SENGÜN<span>.</span></a><span>FAN PROJECT · NON AFFILIÉ À LA NBA OU AUX HOUSTON ROCKETS</span><a href="#home">RETOUR EN HAUT ↑</a></footer>
-<script src="/app.js"></script>
+<footer><a class="brand" href="#home">SENG<span>Ü</span>N<span class="dot">.</span></a><p data-fr="SITE DE FANS · NON AFFILIÉ À LA NBA NI AUX HOUSTON ROCKETS" data-tr="TARAFTAR SİTESİ · NBA VE HOUSTON ROCKETS İLE BAĞLANTISI YOKTUR">SITE DE FANS · NON AFFILIÉ À LA NBA NI AUX HOUSTON ROCKETS</p><a href="https://www.nba.com/player/1630578/alperen-sengun" target="_blank" rel="noreferrer" data-fr="SOURCE OFFICIELLE ↗" data-tr="RESMÎ KAYNAK ↗">SOURCE OFFICIELLE ↗</a></footer>
+<script src="script.js"></script>
 </body></html>
